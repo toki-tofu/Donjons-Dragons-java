@@ -6,7 +6,7 @@ C'est un jeu de rôle de Medieval Fantasy où les joueurs incarnent des personna
 
 ## Organisation
 
-- Travail en **binôme** avec [Jonathan B.](https://github.com/toki-tofu)
+- Travail en **binôme** avec [Joseph C.](https://github.com/Lejo54)
 - Durée : 5 semaines
 - Rendu **hebdomadaire**: code fonctionnel,UML à jour
 
